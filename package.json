@@ -1,7 +1,7 @@
 {
   "name": "post-blog-pg",
   "version": "1.0.0",
-  "description": "Posts management app (Express + PostgreSQL + MVC + Vanilla JS)",
+  
   "main": "server.js",
   "scripts": {
     "start": "node server.js",
