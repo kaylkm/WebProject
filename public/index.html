@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Post Blog </title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="page">
+    <header class="header">
+      <h1>Post Blog</h1>
+    </header>
+
+    <main class="grid">
+      <section class="card">
+        <h2 id="formTitle">Create a post</h2>
+
+        <form id="postForm" autocomplete="off">
+          <input type="hidden" id="postId" />
+
+          <label>
+            <span>Post title</span>
+            <input id="titleInput" type="text" placeholder="Enter title..." required />
+          </label>
+
+          <label>
+            <span>Description</span>
+            <textarea id="descInput" rows="4" placeholder="Enter description..." required></textarea>
+          </label>
+
+          <label>
+            <span>Author of post</span>
+            <input id="authorInput" type="text" placeholder="Enter author..." required />
+          </label>
+
+          <div class="actions">
+            <button type="submit" class="btn primary" id="submitBtn">Create</button>
+            <button type="button" class="btn ghost hidden" id="cancelEditBtn">
+              Cancel edit
+            </button>
+          </div>
+        </form>
+
+        <div class="hint">
+          <small>Tip: click “Edit” on a post to load it into the form.</small>
+        </div>
+      </section>
+
+      <section class="card">
+        <div class="list-header">
+          <h2>All posts</h2>
+          <button class="btn ghost" id="refreshBtn">Refresh</button>
+        </div>
+
+        <div id="status" class="status hidden"></div>
+        <div id="postsList" class="posts"></div>
+      </section>
+    </main>
+
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
